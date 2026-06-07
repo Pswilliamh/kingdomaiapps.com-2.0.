@@ -301,6 +301,28 @@ export default function App() {
           </p>
         </div>
 
+        {/* 2. HERO VIDEO PLAYER DESIGN */}
+        <div className="max-w-3xl mx-auto rounded-2xl border border-slate-800/80 bg-slate-900/10 p-1.5 backdrop-blur-xl shadow-[0_0_35px_rgba(139,92,246,0.15)] ring-1 ring-violet-500/10 relative group transition-all duration-300 hover:border-violet-500/30">
+          <div className="relative aspect-video rounded-[14px] overflow-hidden bg-slate-950 flex flex-col justify-between">
+            {/* Ambient indicator lights */}
+            <div className="absolute top-3 left-3 z-10 flex items-center gap-2 bg-slate-950/80 backdrop-blur px-3 py-1.5 rounded-full border border-slate-800/60">
+              <span className="w-1.5 h-1.5 rounded-full bg-violet-400 animate-pulse"></span>
+              <span className="text-[10px] font-mono font-bold text-slate-300 tracking-wider uppercase">Welcome Address</span>
+            </div>
+            
+            <video 
+              src="/videos/welcome-video.mp4"
+              controls 
+              playsInline 
+              preload="auto"
+              className="w-full h-full object-cover rounded-[14px]"
+              poster="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200"
+            >
+              Your browser does not support the HTML5 video tag.
+            </video>
+          </div>
+        </div>
+
         {/* Active Cinematic Vision Quote and Card */}
         <div className="max-w-xl mx-auto p-0.5 rounded-2xl bg-gradient-to-r from-violet-500/20 via-slate-800 to-cyan-500/20 shadow-xl shadow-slate-950/60 backdrop-blur-lg">
           <div className="bg-slate-950/90 rounded-[14px] p-6 space-y-4 text-center border border-slate-900 relative overflow-hidden group">
@@ -638,17 +660,41 @@ export default function App() {
       </section>
 
       {/* 4. ADDITION: THE PHILOSOPHY SECTION */}
-      <section className="relative z-10 w-full max-w-4xl mx-auto px-6 py-16 border-t border-slate-900/60 overflow-hidden">
-        <div className="text-center space-y-6 max-w-3xl mx-auto relative z-10">
-          <div className="text-[11px] font-mono tracking-[0.25em] text-amber-500/90 uppercase font-bold">
-            WHAT DOES THE SOUL SEE
+      <section className="relative z-10 w-full max-w-5xl mx-auto px-6 py-16 border-t border-slate-900/60">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+          {/* Column 1: Philosophy Content */}
+          <div className="space-y-6 text-left">
+            <div className="text-[11px] font-mono tracking-[0.25em] text-amber-500/90 uppercase font-bold">
+              WHAT DOES THE SOUL SEE
+            </div>
+            <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-white font-sans leading-tight">
+              The Law of <span className="bg-gradient-to-r from-amber-400 via-amber-200 to-yellow-500 bg-clip-text text-transparent">Digital Territory</span>
+            </h2>
+            <p className="text-slate-300 text-sm md:text-base leading-relaxed font-sans opacity-95">
+              We believe the internet is not merely a data stream; it is an infinite grid of sovereign territory. A domain name is more than an address—it is your permanent digital identity, your legal deed, and the baseline anchor of your real estate asset. In an era of centralized tech rental, Kingdom.aiapps returns absolute ownership to the creator. Your knowledge, your domain, your unbending digital estate.
+            </p>
           </div>
-          <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-white font-sans leading-tight">
-            The Law of <span className="bg-gradient-to-r from-amber-400 via-amber-200 to-yellow-500 bg-clip-text text-transparent">Digital Territory</span>
-          </h2>
-          <p className="text-slate-300 text-sm md:text-base leading-relaxed font-sans max-w-2xl mx-auto opacity-95">
-            We believe the internet is not merely a data stream; it is an infinite grid of sovereign territory. A domain name is more than an address—it is your permanent digital identity, your legal deed, and the baseline anchor of your real estate asset. In an era of centralized tech rental, Kingdom.aiapps returns absolute ownership to the creator. Your knowledge, your domain, your unbending digital estate.
-          </p>
+
+          {/* Column 2: Sovereign Avatar Loop */}
+          <div className="relative rounded-2xl border border-slate-800/80 bg-slate-950 p-1.5 shadow-[0_0_30px_rgba(245,158,11,0.12)] ring-1 ring-amber-500/10 overflow-hidden aspect-video flex items-center justify-center">
+            {/* Ambient indicator lights */}
+            <div className="absolute top-3 left-3 z-10 flex items-center gap-2 bg-slate-950/80 backdrop-blur px-2.5 py-1 rounded-full border border-slate-800/60">
+              <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
+              <span className="text-[9px] font-mono font-bold text-amber-400 tracking-wider uppercase">Sovereign Avatar</span>
+            </div>
+
+            <video
+              src="/videos/Sovereign-owner.mp4"
+              autoPlay
+              loop
+              muted
+              playsInline
+              controls={false}
+              className="w-full h-full object-cover rounded-xl"
+            >
+              Your browser does not support the HTML5 video tag.
+            </video>
+          </div>
         </div>
       </section>
 
@@ -825,42 +871,24 @@ export default function App() {
             </h3>
           </div>
           
-          {/* Mock Video Container to match design references */}
-          <div className="relative rounded-xl overflow-hidden aspect-video border border-slate-900 bg-slate-950 flex items-center justify-center">
-            
-            {/* Visual background simulation */}
-            <div className="absolute inset-0 opacity-40 bg-gradient-to-tr from-violet-950 via-slate-950 to-cyan-950" />
-            
-            <img 
-              src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop" 
-              alt="Premium dashboard backdrop preview" 
-              className="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-30"
-              referrerPolicy="no-referrer"
-            />
-
-            {/* Play trigger overlay */}
-            <div className="relative z-10 flex flex-col items-center space-y-4">
-              <button 
-                onClick={() => alert("Loading Master Cinematic sovereign briefing...")}
-                className="w-16 h-16 rounded-full bg-violet-600 hover:bg-violet-500 text-white flex items-center justify-center shadow-lg hover:scale-105 transition-all text-xl cursor-pointer border border-violet-400/30"
-              >
-                <Play className="fill-current w-6 h-6 ml-1 text-slate-100" />
-              </button>
-              <div className="text-center">
-                <p className="text-xs font-bold text-slate-100">Sovereign App Generation Briefing</p>
-                <p className="text-[10px] text-slate-400 font-mono mt-0.5">Length: 1:23 mins | Audio Synthesized</p>
-              </div>
+          {/* Real Purple-framed Video Player Container */}
+          <div className="relative rounded-xl overflow-hidden aspect-video border border-violet-500/30 bg-slate-950 flex items-center justify-center group shadow-[0_0_25px_rgba(139,92,246,0.1)]">
+            {/* Ambient indicator lights */}
+            <div className="absolute top-3 left-3 z-10 flex items-center gap-2 bg-slate-950/80 backdrop-blur px-3 py-1.5 rounded-full border border-slate-800/60">
+              <span className="w-1.5 h-1.5 rounded-full bg-violet-400 animate-pulse"></span>
+              <span className="text-[10px] font-mono font-bold text-slate-300 tracking-wider uppercase">Sovereign Hub Overview</span>
             </div>
 
-            {/* Timeline track mock details */}
-            <div className="absolute inset-x-0 bottom-0 p-3 bg-slate-950/80 border-t border-slate-900 flex items-center justify-between text-[10px] font-mono text-slate-500">
-              <span>0:00 / 1:23</span>
-              <div className="w-1/2 h-1 bg-slate-800 rounded-full overflow-hidden">
-                <div className="h-full bg-violet-500 w-1/4"></div>
-              </div>
-              <span className="text-violet-400">SOVEREIGN V2.0</span>
-            </div>
-
+            <video 
+              src="/videos/AI-partner.mp4"
+              controls 
+              playsInline 
+              preload="auto"
+              className="w-full h-full object-cover rounded-xl"
+              poster="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop"
+            >
+              Your browser does not support the HTML5 video tag.
+            </video>
           </div>
         </div>
       </section>
