@@ -1,0 +1,6 @@
+{
+  "name": "Kingdom AI Apps 2.0",
+  "description": "Establish your digital residence. Build functional, sovereign digital web-estate apps instantly via an effortless natural language builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
